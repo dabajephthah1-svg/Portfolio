@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daba Jephthan Akam — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- ✅ Link to your external stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════ -->
+  <nav>
+    <a href="#hero" class="nav-logo">D<span>.</span>J<span>.</span>Akam</a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div style="display:flex;align-items:center;gap:1rem">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark/light mode"></button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile dropdown menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#education" class="mob-link">Education</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section id="hero">
+    <div class="ring ring-1"></div>
+    <div class="ring ring-2"></div>
+
+    <div class="container hero-grid">
+      <!-- Text side -->
+      <div>
+        <p class="hero-eyebrow">Portfolio — Browser Programming</p>
+        <h1 class="hero-name">Daba Jephthan<br><em>Akam</em></h1>
+        <p class="hero-sub">ICT Student · Web Developer in the Making</p>
+        <div class="hero-badges">
+          <span class="badge">🇫🇮 Savonia UAS</span>
+          <span class="badge">📍 Kuopio, Finland</span>
+          <span class="badge">💻 Browser Programming</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects →</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Photo card -->
+      <div class="hero-visual">
+        <div class="hero-card">
+          <!--
+            ✅ Make sure profile.jpeg is in the SAME folder as index.html
+               If you rename the image, update "src" below to match.
+          -->
+          <img
+            src="profile.jpeg"
+            alt="Daba Jephthan Akam at Savonia University computer lab"
+            class="hero-card-photo"
+          />
+          <div class="hero-card-overlay">
+            <div class="hc-name">Daba J. Akam</div>
+            <div class="hc-role">ICT Student · Savonia UAS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       ABOUT
+  ══════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="reveal">
+          <span class="s-label">About Me</span>
+          <div class="stat-grid">
+            <div class="stat-card">
+              <div class="stat-num">2024</div>
+              <div class="stat-label">Enrolled at Savonia</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">ICT</div>
+              <div class="stat-label">Degree Program</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">FI</div>
+              <div class="stat-label">Study Location</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">Web</div>
+              <div class="stat-label">Specialisation</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-body reveal">
+          <h2>Passionate about crafting meaningful digital experiences</h2>
+          <p>I am <strong>Daba Jephthan Akam</strong>, a motivated ICT student at Savonia University of Applied Sciences, currently immersed in the world of browser programming and modern web development.</p>
+          <p>My academic journey is driven by curiosity — I love exploring how the web works under the hood, from structuring semantic HTML to orchestrating smooth JavaScript interactions that genuinely delight users.</p>
+          <p>This portfolio is built as part of my <em>Browser Programming</em> course project at Savonia, serving both as a learning milestone and a showcase of what I can create with the foundational tools of the open web.</p>
+          <a href="#contact" class="btn btn-outline" style="margin-top:1.2rem">Let's connect</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       SKILLS
+  ══════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <span class="s-label reveal">Skills &amp; Tools</span>
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:600;margin-bottom:.4rem">
+        Technologies I work with
+      </h2>
+      <p class="reveal" style="color:var(--muted);font-size:.92rem;max-width:520px">
+        A growing toolkit built through coursework, personal projects, and hands-on tinkering.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-level="90">
+          <div class="skill-icon-wrap">🌐</div>
+          <div class="skill-name">HTML5</div>
+          <div class="tags"><span class="tag">Semantic</span><span class="tag">Accessibility</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="82">
+          <div class="skill-icon-wrap">🎨</div>
+          <div class="skill-name">CSS3</div>
+          <div class="tags"><span class="tag">Flexbox</span><span class="tag">Grid</span><span class="tag">Animations</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="74">
+          <div class="skill-icon-wrap">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="tags"><span class="tag">ES6+</span><span class="tag">DOM</span><span class="tag">Fetch API</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="58">
+          <div class="skill-icon-wrap">⚛️</div>
+          <div class="skill-name">React</div>
+          <div class="tags"><span class="tag">Components</span><span class="tag">Hooks</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="64">
+          <div class="skill-icon-wrap">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="tags"><span class="tag">Scripting</span><span class="tag">Automation</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="53">
+          <div class="skill-icon-wrap">🗄️</div>
+          <div class="skill-name">Databases</div>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">JSON</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="70">
+          <div class="skill-icon-wrap">🛠️</div>
+          <div class="skill-name">Dev Tools</div>
+          <div class="tags"><span class="tag">Git</span><span class="tag">VS Code</span><span class="tag">DevTools</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+        <div class="skill-card reveal" data-level="78">
+          <div class="skill-icon-wrap">📱</div>
+          <div class="skill-name">Responsive Design</div>
+          <div class="tags"><span class="tag">Mobile-first</span><span class="tag">Media Queries</span></div>
+          <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <span class="s-label reveal">Projects</span>
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:600;margin-bottom:.4rem">
+        Things I've built
+      </h2>
+      <p class="reveal" style="color:var(--muted);font-size:.92rem;max-width:520px">
+        Academic and personal projects that demonstrate my growth as a developer.
+      </p>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-thumb-stripe"></div>
+            💼
+          </div>
+          <div class="project-body">
+            <div class="project-cat">Browser Programming</div>
+            <div class="project-title">Personal Portfolio Website</div>
+            <p class="project-desc">A fully responsive, accessible portfolio featuring dark/light mode, scroll animations, and a cohesive design system — built with pure HTML, CSS, and JavaScript.</p>
+            <div class="project-footer">
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+              <span class="project-link">View →</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-thumb-stripe"></div>
+            🌦️
+          </div>
+          <div class="project-body">
+            <div class="project-cat">Web Application</div>
+            <div class="project-title">Weather Dashboard</div>
+            <p class="project-desc">A real-time weather app consuming a public REST API, with forecast display, location search, and responsive layout across all screen sizes.</p>
+            <div class="project-footer">
+              <div class="tags"><span class="tag">JS</span><span class="tag">Fetch API</span><span class="tag">CSS Grid</span></div>
+              <span class="project-link">View →</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-thumb-stripe"></div>
+            📝
+          </div>
+          <div class="project-body">
+            <div class="project-cat">Productivity Tool</div>
+            <div class="project-title">Task Manager App</div>
+            <p class="project-desc">A localStorage-powered task manager with drag-and-drop reordering, priority tags, and deadline tracking — built to sharpen DOM manipulation skills.</p>
+            <div class="project-footer">
+              <div class="tags"><span class="tag">JavaScript</span><span class="tag">LocalStorage</span></div>
+              <span class="project-link">View →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       EDUCATION
+  ══════════════════════════════════ -->
+  <section id="education">
+    <div class="container" style="max-width:700px">
+      <span class="s-label reveal">Education</span>
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:600;margin-bottom:.4rem">
+        Academic Journey
+      </h2>
+
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-year">2024 — Present</div>
+          <div class="edu-title">Bachelor of Engineering — Information Technology</div>
+          <div class="edu-school">
+            Savonia University of Applied Sciences · Kuopio, Finland<br>
+            <span class="edu-accent">Specialisation: Software Engineering &amp; Web Development</span>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-year">Current Course</div>
+          <div class="edu-title">Browser Programming Project</div>
+          <div class="edu-school">Building modern, interactive, responsive web experiences using HTML5, CSS3, and JavaScript — this portfolio is the direct outcome of that coursework.</div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-year">Ongoing</div>
+          <div class="edu-title">Self-directed Learning</div>
+          <div class="edu-school">Continuously expanding skills through online platforms, open-source exploration, and building real projects in the browser ecosystem.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       CONTACT
+  ══════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <span class="s-label">Contact</span>
+          <h2>Let's start a <em style="font-family:'Playfair Display',serif;font-style:italic">conversation</em></h2>
+          <p>Whether it's a collaboration, course feedback, or just a hello — I'm always happy to connect with fellow students and developers.</p>
+          <div class="contact-links">
+            <a href="mailto:dabaakam@yahoo.com" class="c-link">
+              <div class="c-icon">✉️</div> dabaakam@yahoo.com
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="c-link">
+              <div class="c-icon">💼</div> LinkedIn Profile
+            </a>
+            <a href="https://github.com" target="_blank" class="c-link">
+              <div class="c-icon">🐙</div> GitHub
+            </a>
+            <div class="c-link" style="cursor:default">
+              <div class="c-icon">📍</div> Kuopio, Finland
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form class="contact-form" id="cForm" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Jane" required/>
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="jane@example.com" required/>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <input type="text" placeholder="Project collaboration…"/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell me about your idea…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:.3rem">
+              Send Message →
+            </button>
+            <div class="form-msg" id="fMsg">✅ Message sent! I'll get back to you soon.</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer>
+    <div class="footer-brand">D.J.Akam</div>
+    <div class="footer-copy">© 2025 Daba Jephthan Akam — Savonia UAS Browser Programming Project</div>
+  </footer>
+
+
+  <!-- ✅ Link to your external JavaScript file (always at the bottom of body) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
